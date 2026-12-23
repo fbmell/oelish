@@ -1,0 +1,287 @@
+{
+ "_comment": "Butikker, der læses af tools/hent_egen.mjs (r = læser). Samme felter som butikker.json.",
+ "shops": [
+  {
+   "id": "uhrskov",
+   "name": "Uhrskov Vine",
+   "url": "https://www.uhrskov-vine.dk",
+   "p": "egen",
+   "r": "magento",
+   "kind": "vinbutik",
+   "fmt": "v",
+   "fee": null,
+   "free_from": null,
+   "checked": "2026-12-23",
+   "start": "https://www.uhrskov-vine.dk/produkter/specialiteter/special-oel",
+   "list": {
+    "url": "https://www.uhrskov-vine.dk/produkter/specialiteter/special-oel"
+   },
+   "sep": ","
+  },
+  {
+   "id": "vildmedvin",
+   "name": "VildMedVin",
+   "url": "https://www.vildmedvin.dk",
+   "p": "egen",
+   "r": "vsf",
+   "kind": "vinbutik",
+   "fmt": "bn",
+   "fee": null,
+   "free_from": null,
+   "checked": "2026-12-23",
+   "start": "https://www.vildmedvin.dk/ol",
+   "list": {
+    "name": "ol"
+   },
+   "sep": ","
+  },
+  {
+   "id": "whiskydk",
+   "name": "Whisky.dk",
+   "url": "https://www.whisky.dk",
+   "p": "egen",
+   "r": "whisky",
+   "kind": "spiritusbutik",
+   "fmt": "pre",
+   "fee": null,
+   "free_from": null,
+   "checked": "2026-12-23",
+   "start": "https://www.whisky.dk/shop/oel-224s1.html",
+   "list": {
+    "url": "/shop/oel-224s1.html"
+   }
+  },
+  {
+   "id": "jyskvin",
+   "name": "Jysk Vin",
+   "url": "https://www.jyskvin.dk",
+   "p": "egen",
+   "r": "jysk",
+   "kind": "vinbutik",
+   "fmt": "v",
+   "fee": null,
+   "free_from": 699,
+   "checked": "2026-12-23",
+   "start": "https://www.jyskvin.dk/special-oel",
+   "list": {
+    "urls": [
+     "/special-oel",
+     "/hvedeoel",
+     "/stout",
+     "/pale-ale",
+     "/juleoel",
+     "/saesonoel",
+     "/andre-specialoel",
+     "/belgisk-inspireret"
+    ]
+   }
+  },
+  {
+   "id": "nemlig",
+   "name": "Nemlig.com",
+   "url": "https://www.nemlig.com",
+   "p": "egen",
+   "r": "nemlig",
+   "kind": "supermarked",
+   "fmt": "v",
+   "fee": null,
+   "free_from": null,
+   "checked": "2026-12-23",
+   "start": "https://www.nemlig.com/kategori/drikkevarer/oel",
+   "list": {
+    "url": "/kategori/drikkevarer/oel"
+   },
+   "super": true,
+   "pakke": true
+  },
+  {
+   "id": "havnensvin",
+   "name": "Havnens Vin",
+   "url": "https://havnens-vin.dk",
+   "p": "egen",
+   "r": "magento",
+   "kind": "vinbutik",
+   "fmt": "bn",
+   "fee": null,
+   "free_from": null,
+   "checked": "2026-12-23",
+   "start": "https://havnens-vin.dk/ol.html",
+   "list": {
+    "url": "https://havnens-vin.dk/ol.html?product_list_limit=60"
+   },
+   "detail": true
+  },
+  {
+   "id": "humledrik",
+   "name": "Humledrik",
+   "url": "https://humledrik.dk",
+   "p": "egen",
+   "r": "shoporama",
+   "kind": "ølbutik",
+   "fmt": "v",
+   "fee": null,
+   "free_from": null,
+   "checked": "2026-12-23",
+   "start": "https://humledrik.dk/alle-vores-oel",
+   "list": {
+    "url": "/alle-vores-oel"
+   },
+   "detail": true,
+   "felter": true
+  },
+  {
+   "id": "beerme",
+   "name": "Beer Me",
+   "url": "https://www.beer-me.dk",
+   "p": "egen",
+   "r": "ideal",
+   "kind": "ølbutik",
+   "fmt": "nb",
+   "fee": null,
+   "free_from": null,
+   "checked": "2026-12-23",
+   "start": "https://www.beer-me.dk/kategori/bland-selv",
+   "list": {
+    "url": "/kategori/bland-selv"
+   },
+   "detail": true,
+   "fra": true
+  },
+  {
+   "id": "badseed",
+   "name": "Bad Seed Brewing",
+   "url": "https://badseed.dk",
+   "p": "egen",
+   "r": "sylius",
+   "kind": "bryggeri",
+   "fmt": "own:Bad Seed",
+   "fee": null,
+   "free_from": 695,
+   "checked": "2026-12-23",
+   "start": "https://badseed.dk/t/oel",
+   "list": {
+    "url": "/t/oel"
+   },
+   "detail": true,
+   "alt": true,
+   "z": 44
+  },
+  {
+   "id": "detlille",
+   "name": "Det Lille Bryggeri",
+   "url": "https://www.detlillebryggeri.dk",
+   "p": "egen",
+   "r": "smartweb",
+   "kind": "bryggeri",
+   "fmt": "own:Det Lille Bryggeri",
+   "fee": null,
+   "free_from": null,
+   "checked": "2026-12-23",
+   "urls": [
+    "https://www.detlillebryggeri.dk/produktkatalog/9-oelsortiment/"
+   ],
+   "detail": true
+  },
+  {
+   "id": "skands",
+   "name": "Bryggeriet Skands",
+   "url": "https://bryggeriet-skands.dk",
+   "p": "egen",
+   "r": "smartweb",
+   "kind": "bryggeri",
+   "fmt": "own:Skands",
+   "fee": null,
+   "free_from": null,
+   "checked": "2026-12-23",
+   "urls": [
+    "https://bryggeriet-skands.dk/shop/4-https-bryggeriet-skandsdk-shop-4-alle-oel-flaske-daase/"
+   ],
+   "detail": true
+  },
+  {
+   "id": "thyrasbryg",
+   "name": "Thyras Bryg",
+   "url": "https://thyrasbryg.dk",
+   "p": "egen",
+   "r": "smartweb",
+   "kind": "bryggeri",
+   "fmt": "own:Thyras Bryg",
+   "fee": null,
+   "free_from": 600,
+   "checked": "2026-12-23",
+   "urls": [
+    "https://thyrasbryg.dk/shop/14-alle-oel/"
+   ],
+   "detail": true,
+   "cut": "Gratis fragt"
+  },
+  {
+   "id": "kloster",
+   "name": "Klosterbryggeriet",
+   "url": "https://klosterbryggeriet.dk",
+   "p": "egen",
+   "r": "smartweb",
+   "kind": "bryggeri",
+   "fmt": "own:Klosterbryggeriet",
+   "fee": null,
+   "free_from": null,
+   "checked": "2026-12-23",
+   "urls": [
+    "https://klosterbryggeriet.dk/sortiment/6-klosterbryggeriets-oel/"
+   ],
+   "detail": true
+  },
+  {
+   "id": "smallbatch",
+   "name": "Bornholm Bornholm Bornholm",
+   "url": "https://bornholmbornholmbornholm.dk",
+   "p": "egen",
+   "r": "umbraco",
+   "kind": "specialbutik",
+   "fmt": "v",
+   "fee": null,
+   "free_from": null,
+   "checked": "2026-12-23",
+   "start": "https://bornholmbornholmbornholm.dk/da/category/oel-spiritus",
+   "list": {
+    "urls": [
+     "/da/category/oel-spiritus"
+    ]
+   },
+   "detail": true,
+   "v": "^Small Batch Bornholm$"
+  }
+ ],
+ "excluded": [
+  {
+   "id": "bilkatogo",
+   "name": "BilkaToGo",
+   "url": "https://www.bilkatogo.dk/kategori/drikkevarer/oel/",
+   "why": "Mest almindelig øl; de få specialøl kan komme med senere."
+  },
+  {
+   "id": "tyskoel",
+   "name": "Tysk Øl",
+   "url": "https://tyskoel.dk",
+   "why": "Siden har ingen webshop med priser."
+  },
+  {
+   "id": "hornbeer",
+   "name": "Hornbeer",
+   "url": "https://hornbeer.dk",
+   "why": "Viser kun sortimentet, ingen priser. Øllene findes hos andre butikker."
+  },
+  {
+   "id": "braunstein",
+   "name": "Braunstein",
+   "url": "https://braunstein.dk",
+   "why": "Viser kun sortimentet, ingen priser."
+  },
+  {
+   "id": "drinkabeer",
+   "name": "Drinkabeer",
+   "url": "https://drinkabeer.dk",
+   "why": "Viser ingen varer uden aldersbekræftelse."
+  }
+ ]
+}

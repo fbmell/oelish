@@ -1,0 +1,48 @@
+# id | ISO-nummer | navn | stilarter (,) | andre navne (;) | tekst
+DK | 208 | Danmark | juleoel,ipa,imperial-stout,mild,neipa | denmark;dansk;danske;danish | Fra to store pilsnerbryggerier til et af verdens tætteste landskaber af små. Siden 2000 er der kommet over 200 bryggerier til, og danske navne som Mikkeller og To Øl er kendt i hele verden. Hvidtøl, skibsøl og juleøl er de gamle danske bidrag.
+BE | 56 | Belgien | geuze,lambic,tripel,quadrupel,saison,flandersk-roed,witbier | belgium;belgisk;belgiske;belgian;belgie;belgië | Intet land har så mange egne stilarter på så lidt plads: vildtgæret lambic ved Bruxelles, klosterøl fra trappisterne, gårdøl i Vallonien og syrlig, fadlagret rødøl i Flandern. Den belgiske ølkultur er på UNESCO's liste over immateriel kulturarv.
+DE | 276 | Tyskland | pilsner,helles,hefeweizen,doppelbock,maerzen,rauchbier,koelsch | germany;tysk;tyske;german;deutschland | Lagerens og hvedeøllens hjemland. Renhedsloven fra 1516 har holdt fast i vand, malt og humle, og hver by har sin egen specialitet: Kölsch i Köln, røgøl i Bamberg og weissbier i München.
+CZ | 203 | Tjekkiet | tjekkisk-pilsner,dunkel | czech;tjekkisk;tjekkiske;czechia;czech republic | Pilsnerens fødested. Tjekkerne drikker mest øl i verden pr. indbygger, og her handler det om frisk fadøl, blødt vand og Saaz-humle.
+GB | 826 | Storbritannien | bitter,porter,stout,barley-wine,scotch-ale,imperial-stout,neipa | england;engelsk;engelske;uk;united kingdom;scotland;skotland;skotsk;wales;northern ireland;nordirland;english;great britain | Pubbernes land, og her blev både porter, stout, IPA og barley wine til. Cask ale fra tappetårnet lever videre, mens nye bryggerier i London, Manchester og Skotland laver nogle af Europas bedste hazy IPA'er.
+IE | 372 | Irland | stout,red-ale | ireland;irsk;irske;irish | Den tørre stouts land. Guinness fylder det hele, men de små bryggerier har bragt både rødøl og stærke stouts tilbage.
+NL | 528 | Holland | quadrupel,imperial-stout,bock,neipa | netherlands;hollandsk;hollandske;dutch;nederlandene;the netherlands | To trappistklostre, en årlig bockøl-tradition og en ny generation, der er særlig kendt for tunge, fadlagrede stouts.
+US | 840 | USA | ipa,west-coast-ipa,neipa,dneipa,pale-ale,ba-stout,wild-ale,pastry-stout | united states;amerikansk;amerikanske;american;u.s.a. | Her begyndte den moderne ølbølge i 1970'erne. Humlen fra Yakima, IPA'en på begge kyster og stout på bourbonfade har siden ændret øl i hele verden.
+CA | 124 | Canada | neipa,imperial-stout,saison | canadisk;canadiske;canadian | Québec ligger tæt på både Belgien og Vermont i smag: saison og vildgær på den ene side, bløde hazy IPA'er på den anden.
+SE | 752 | Sverige | neipa,pastry-stout,ipa,imperial-stout | sweden;svensk;svenske;swedish | Stramme alkoholregler og en opfindsom ølscene. Omnipollo gjorde pastry stout og milkshake IPA til verdensnavne, og Göteborg er fyldt med IPA-bryggerier.
+NO | 578 | Norge | imperial-porter,ipa,golden-ale | norway;norsk;norske;norwegian | Nøgne Ø viste vejen med kraftige ales. På Vestlandet lever de gamle gårdgærstammer, kveik, som nu bruges af bryggerier over hele verden.
+FI | 246 | Finland | baltisk-porter,neipa | finnish;finsk;finske | Hjemsted for sahti, en gammel gårdøl siet gennem enebær, og for god baltisk porter.
+EE | 233 | Estland | baltisk-porter,imperial-stout,pastry-sour | estonia;estisk;estiske;estonian | Põhjala i Tallinn har gjort landet kendt for baltisk porter og fadlagret stout med ingredienser fra skoven.
+LV | 428 | Letland | baltisk-porter,lager | latvia;lettisk;latvian | Porter fra Riga og en voksende flok små bryggerier.
+LT | 440 | Litauen | golden-ale,lager | lithuania;litauisk;lithuanian | Nordlitauens gårdøl er en af Europas sidste levende landlige øltraditioner.
+PL | 616 | Polen | baltisk-porter,rauchbier,pastry-stout,frugt-sour | poland;polsk;polske;polish | Baltisk porter og den gamle røgede hvedeøl grodziskie er de polske klassikere. De nye bryggerier er stærke i smoothie sour og tung stout.
+FR | 250 | Frankrig | biere-de-garde,saison,wild-ale | france;fransk;franske;french | Nordfrankrig har sin egen gårdøl, bière de garde. Resten af landet er kommet med i den nye ølbølge, ofte med vinfade og druer.
+IT | 380 | Italien | wild-ale,pilsner,tjekkisk-pilsner | italy;italiensk;italienske;italian | Vinlandet, der opfandt sin egen øl: italian grape ale med druemost og den tørhumlede italienske pilsner.
+ES | 724 | Spanien | neipa,imperial-stout,dneipa | spain;spansk;spanske;spanish | Barcelona og Baskerlandet er centrum for den nye spanske øl, med hazy IPA og tung stout på højt niveau.
+PT | 620 | Portugal | imperial-porter,neipa | portuguese;portugisisk;portugisiske | En ung ølscene omkring Lissabon og Porto. Fade fra portvinen er landets hemmelige våben.
+AT | 40 | Østrig | vienna-lager,maerzen,quadrupel | austria;østrigsk;østrigske;austrian | Landet bag wienerlageren, og hjemsted for trappistklostret Engelszell, der bryggede øl frem til 2023.
+CH | 756 | Schweiz | wild-ale,saison | switzerland;schweizisk;schweiziske;swiss | BFM i Jurabjergene var blandt de første i Europa til moderne fadlagret syrlig øl.
+IS | 352 | Island | stout,ipa,juleoel | iceland;islandsk;islandske;icelandic | Øl over 2,25 % var forbudt indtil 1. marts 1989. I dag brygges der med alt fra lakrids til røget malt.
+HU | 348 | Ungarn | neipa,pastry-sour | hungary;ungarsk;ungarske;hungarian | Budapest er blevet et knudepunkt for hazy IPA og frugtsur.
+SK | 703 | Slovakiet | tjekkisk-pilsner,frugt-sour | slovakia;slovakisk;slovak | Gammel lagertradition i slægt med den tjekkiske og en ny generation af bryggerier.
+SI | 705 | Slovenien | pale-ale,ipa | slovenia;slovensk;slovenian | Lille ølland, men stor på humle: Styrian Golding vokser i Savinja-dalen.
+HR | 191 | Kroatien | ipa,pale-ale | croatia;kroatisk;croatian | Zagreb er centrum for landets nye bryggerier.
+RO | 642 | Rumænien | neipa,imperial-stout | romania;rumænsk;romanian | En ung scene, der for alvor er kommet i gang i 2010'erne.
+UA | 804 | Ukraine | gose,imperial-stout | ukrainian;ukrainsk;ukrainske | Kendt for syrlig gose med tomat og urter og for bryggerier, der har fortsat gennem krigen.
+GR | 300 | Grækenland | pilsner,golden-ale | greece;græsk;greek | Små øbryggerier og lyse, læskende stilarter til varmen.
+LU | 442 | Luxembourg | pilsner,lager | luxembourgsk | Lille land med gamle lagerbryggerier.
+FO | 234 | Færøerne | lager,stout,juleoel | faroe islands;færøsk;færøske | Føroya Bjór har brygget siden 1888, og Okkara er den nye.
+GL | 304 | Grønland | golden-ale,brown-ale | greenland;grønlandsk | Få og små bryggerier, nogle med smeltet indlandsis som bryggevand.
+JP | 392 | Japan | witbier,ipa,lager | japanese;japansk;japanske | Præcise lagere og bryggerier som Hitachino Nest, der bruger yuzu, rød ris og cedertræ.
+AU | 36 | Australien | pale-ale,neipa | australia;australsk;australian | Pale ale og egne humlesorter som Galaxy og Vic Secret.
+NZ | 554 | New Zealand | pilsner,pale-ale,ipa | newzealandsk;new zealandsk | Lille ølland med stor betydning: Nelson Sauvin, Motueka og Nectaron er med i øl over hele verden.
+MX | 484 | Mexico | vienna-lager,lager | mexicansk;mexikansk;mexican | Østrigske indvandrere tog wienerlageren med i 1800-tallet, og den lever endnu.
+BR | 76 | Brasilien | frugt-sour,imperial-stout | brazil;brasiliansk;brazilian | Tropisk frugt i syrlig øl er blevet landets egen stil.
+CN | 156 | Kina | gose,imperial-stout | china;kinesisk;chinese | Verdens største ølmarked. De små bryggerier bruger te, peber og lokale frugter.
+TH | 764 | Thailand | lager | thailandsk;thai | Lyse lagere til stærk mad.
+IN | 356 | Indien | lager | india;indisk;indian | Lyse lagere til stærk mad.
+BG | 100 | Bulgarien | neipa,imperial-stout | bulgaria;bulgarsk;bulgarian | En ung scene omkring Sofia med både hazy IPA og tung stout.
+RS | 688 | Serbien | ipa,pale-ale | serbia;serbisk;serbian | Beograd er centrum for landets nye bryggerier.
+MT | 470 | Malta | pale-ale,gose | maltesisk;maltese | Lille ø med få, små bryggerier.
+LK | 144 | Sri Lanka | stout | srilankansk | Tropisk stout er en arv fra kolonitiden.
+VN | 704 | Vietnam | lager,witbier | vietnamesisk;vietnamese | Lette lagere og bryggerier, der bruger lokale krydderier.
+KR | 410 | Sydkorea | neipa,ipa,lager | korea;south korea;sydkoreansk;sydkoreanske;korean;seoul | Seoul er fuld af små bryggerier, der laver tågede IPA'er og gæstebryg med amerikanske kolleger.

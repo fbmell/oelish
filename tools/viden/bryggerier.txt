@@ -1,0 +1,539 @@
+# Bryggerier: navn | land | område | andre navne (;) | mærker, der er en del af ølnavnet (;) | t = trappist
+# Kun det, der er sikkert. Tomt felt = ukendt. Ord som Brewing, Brewery, Brouwerij, Bryghus og Co. behøver ikke stå som andre navne (fjernes af scrape/navne.mjs).
+To Øl|DK|sjaelland|To Øl CPH;ToØl;TØC;To Øl City;To Ol;Tool Beer|Gose to Hollywood|
+Dry & Bitter|DK|sjaelland|Dry & Bitter Webshop;Dry and Bitter;Dry&Bitter||
+Alefarm|DK|sjaelland|Ale Farm||
+Gamma|DK|hovedstaden|Gamma Brewing Company ApS||
+Ebeltoft Gårdbryggeri|DK|midtjylland|Ebeltoft Gaardbryggeri;Ebeltoft||
+Mikkeller|DK|hovedstaden|Mikkeller Aps||
+Ølsnedkeren|DK|hovedstaden|Oelsnedkeren||
+Fanø Bryghus|DK|sydjylland|Fanø;Fanø Bryghus Webshop;Fano Bryghus||
+Amager Bryghus|DK|hovedstaden|Amager|Double Black Mash|
+Bad Seed|DK||||
+Flying Couch|DK|hovedstaden|||
+Åben|DK|hovedstaden|Åben Bryg;Aaben|Mumbo Jumbo|
+People Like Us|DK|hovedstaden|||
+Skands|DK|hovedstaden|Bryggeriet Skands||
+Observatoriet|DK||||
+Det Lille Bryggeri|DK|sjaelland|||
+Stepping Stone|DK|hovedstaden|Stepping Stone Brewery;Steppingstone||
+Lille Holmgaard|DK|midtjylland|Lille Holmgård;Lille Holmgård Bryghus;Lille Holmgaard Bryghus||
+Willemoes|DK|fyn|Vestfyen;Bryggeriet Vestfyen||
+Humleland|DK||||
+Kølster|DK|sjaelland|Bryggeriet Kølster;Kølster Malt og Øl||
+Randers Bryghus|DK|midtjylland|Randers;Bryghuset i Randers||
+Syndikatet|DK|midtjylland|||
+Penyllan|DK|hovedstaden|||
+Bryghuset Møn|DK|lolland-falster|Møn Bryghus;Møns Bryghus;Bryghuset Mon||
+Rockabilly Brew|DK||||
+The Man Behind|DK||||
+Ghost Brewing|DK||Ghost||
+Thyras Bryg|DK||||
+Slowburn|DK|hovedstaden|Slowburn Brewing Co-Op.;Slowburn Coop||
+Ugly Duck|DK|fyn|||
+Indslev Bryggeri|DK|fyn|Indslev;Spelt||
+Copenhagen Commons|DK|hovedstaden|||
+BLAS|DK||||
+Too Old To Die Young|DK|hovedstaden|TOTDY;Too Old to Die Young Brewing||
+Svaneke Bryghus|DK|bornholm|Svaneke||
+Bøgedal|DK|sydjylland|Bøgedal Brew;Bøgedal Bryghus||
+Elmeleven|DK||||
+Hjort Beer|DK||Hjort Craft Beer;Hjort;Hjortbeer||
+Ørbæk Bryggeri|DK|fyn|Ørbæk||
+Kolding Gårdbryggeri|DK|sydjylland|||
+Krenkerup|DK|lolland-falster|Krenkerup Bryggeri||
+Klosterbryggeriet|DK||Kloster Bryggeri;Kloster Bryggeriet||
+Hornbeer|DK|sjaelland|||
+Gamborg Bryghus|DK|fyn|Gamborg||
+Thisted Bryghus|DK|nordjylland|Thisted|Limfjordsporter;Limfjords Porter|
+Small Batch Bornholm|DK|bornholm|Small Batch||
+Skuldborg Bryghus|DK||Skuldborg||
+Aarhus Bryghus|DK|midtjylland|Aarhus||
+Svendborgsund Bryghus|DK|fyn|Svendborgsund||
+Rybryg|DK||||
+Ribe Bryghus|DK|sydjylland|Ribe;Ribe Ryghus||
+Refsvindinge|DK|fyn||Ale No. 16|
+Braunstein|DK|sjaelland|||
+Skøl|DK||SKØL Brygkompagni;Skøl Brygkompagni||
+Esbjerg Bryghus|DK|sydjylland|Esbjerg||
+Bryg365|DK||Bryg 365||
+Midtfyns Bryghus|DK|fyn|Midtfyns;Midtfyn Bryghus||
+Kasper Brew|DK||Kasper Brew co.||
+Falster Bryghus|DK|lolland-falster|Falster||
+Danish Nature Brew|DK||||
+Ærø Bryggeri|DK|fyn|Rise Bryggeri;Ærø||
+Herslev Bryghus|DK|sjaelland|Herslev||
+Warpigs|DK|hovedstaden|War Pigs;Warpigs Kødbyen||
+Nørrebro Bryghus|DK|hovedstaden|Nørrebro||
+Just One|DK||||
+Beer Here|DK||||
+Kissmeyer|DK||||
+Grauballe Bryghus|DK|midtjylland|Grauballe||
+Silkeborg Bryghus|DK|midtjylland|Silkeborg||
+Fur Bryghus|DK|midtjylland|Fur||
+Skagen Bryghus|DK|nordjylland|Skagen||
+Frederikshavn Bryghus|DK|nordjylland|Frederikshavn||
+Hr. Skov|DK|sydjylland|Hr Skov||
+Borgs Bryghus|DK||||
+Christiania Bryghus|DK|hovedstaden|Christiania||
+Kerteminde Bryggeri|DK|fyn|Kerteminde||
+Fjord Bryggeri|DK||Fjord Bryggeri og Destilleri;Fjord||
+Sharktor|DK||SharktorBrewing||
+1633 Brewing Co.|DK||1633||
+Ølluminati|DK||Oelluminati||
+Raasted Bryghus|DK|midtjylland|Raasted||
+Wintercoat|DK|midtjylland|||
+Hancock|DK|midtjylland|Hancock Bryggerierne||
+Carlsberg|DK|hovedstaden|Jacobsen||
+Tuborg|DK|hovedstaden|||
+Søgaards Bryghus|DK|nordjylland|Søgaards||
+Evil Twin|US|new-york|Evil Twin NYC;Evil Twin Brewing NYC;Evil Twin New York City||
+Omnipollo|SE|stockholm|||
+Stigbergets|SE|goeteborg|Stigbergets Bryggeri||
+Dugges|SE|goeteborg|||
+Fermenterarna|SE||||
+Brewski|SE|skaane|||
+Poppels|SE|goeteborg|Poppels Bryggeri||
+Gotlands Bryggeri|SE||Gotlands||
+Pistonhead|SE||||
+Beerbliotek|SE|goeteborg|||
+Brekeriet|SE|skaane|||
+O/O Brewing|SE|goeteborg|||
+Nerd Brewing|SE||Nerd||
+Nynäshamns Ångbryggeri|SE|stockholm|Nynäshamns||
+Salikatt|NO|vestland|||
+Lervig|NO|vestland|Lervig Aktiebryggeri;Lervig Norge||
+Rygr|NO||RYGR brygghus;Rygr Brygghùs||
+Nøgne Ø|NO|vestland|Nogne O||
+Amundsen|NO|oslo|||
+HaandBryggeriet|NO|oslo|Haand||
+7 Fjell|NO|vestland|||
+Monkey Brew|NO||||
+Borg Brugghús|IS||Borg;Borg Brugghus||
+Einstök|IS||Einstok||
+CoolHead|FI||Cool Head;CoolHead Brew||
+Salama|FI||||
+Põhjala|EE|tallinn|Pohjala||
+Pühaste|EE||Puhaste||
+Ārpus|LV||Arpus||
+Volfas Engelman|LT||||
+Funky Fluid|PL|warszawa|||
+Stu Mostów|PL|suedpolen|Browar Stu Mostow;Browar Stu Mostów;Stu Mostow||
+Pinta|PL|suedpolen|||
+Artezan|PL|warszawa|||
+Sibeeria|CZ|boehmen|||
+Kozel|CZ|boehmen|Velkopopovický Kozel;Velkopopovicky Kozel||
+Primátor|CZ|boehmen|Primator||
+Vinohradský Pivovar|CZ|boehmen|Vinohradsky||
+Zichovec|CZ|boehmen|Rodinný pivovar Zichovec||
+Pilsner Urquell|CZ|boehmen|||
+Budweiser Budvar|CZ|boehmen|Budvar;Budejovicky Budvar||
+Bernard|CZ|boehmen|||
+Mad Scientist|HU||||
+Horizont|HU||||
+Hop Hooligans|RO||||
+Sofia Electric|BG||Sofia Electeic Brewing||
+Fuerst Wiacek|DE|berlin|Fürst Wiacek||
+Sudden Death|DE|nordtyskland|Sudden death Lübeck||
+FrauGruber|DE|bayern|Frau Gruber||
+Maisel|DE|franken|Brauerei Gebr. Maisel;Maisel's;Maisel & Friends||
+Schneider Weisse|DE|bayern|Schneider;G. Schneider & Sohn;Schneider Weisse G. Schneider & Sohn|Aventinus|
+Schlenkerla|DE|franken|Aecht Schlenkerla;Brauerei Heller;Heller-Bräu||
+Weihenstephaner|DE|bayern|Weihenstephan;Bayerische Staatsbrauerei Weihenstephan||
+Ayinger|DE|bayern|Ayinger Privatbrauerei|Celebrator|
+Paulaner|DE|bayern|||
+Franziskaner|DE|bayern|Spaten Franziskaner Löwenbräu Gruppe;Spaten;Löwenbräu||
+Augustiner|DE|bayern|Augustiner Bräu||
+Hofbräu München|DE|bayern|Hofbräu||
+Hacker-Pschorr|DE|bayern|Hacker Pschorr||
+Erdinger|DE|bayern|||
+Andechs|DE|bayern|Andechser;Klosterbrauerei Andechs||
+Tegernseer|DE|bayern|||
+Früh|DE|koeln-duesseldorf|Cölner Hofbräu Früh;Früh Kölsch||
+Benediktiner|DE|bayern|Benediktiner Weissbräu||
+Insel-Brauerei|DE|nordtyskland|Insel Brauerei;Rügener Insel-Brauerei;Rügener Insel Brauerei||
+Störtebeker|DE|nordtyskland|Störtebeker Braumanufaktur||
+Flensburger|DE|nordtyskland|Flensburger Brauerei||
+Einbecker|DE|nordtyskland|||
+Köstritzer|DE|sachsen|||
+Kulmbacher|DE|franken|||
+Superfreunde|DE||||
+Schwarze Rose|DE||||
+Kees|NL||||
+Moersleutel|NL||Moersleutel Pastry Factory||
+Frontaal|NL|noord-brabant|||
+Jopen|NL|holland-kyst|||
+Hoppe|NL|holland-kyst|Hoppe Beer||
+Emelisse|NL||||
+De Molen|NL|holland-kyst|||
+Uiltje|NL|holland-kyst|Het Uiltje||
+La Trappe|NL|noord-brabant|Bierbrouwerij De Koningshoeven;De Koningshoeven;Koningshoeven||t
+Zundert|NL|noord-brabant|Trappistenbrouwerij de Kievit B.V;Trappistenbrouwerij de Kievit||t
+Brouwerij 't IJ|NL|holland-kyst|Het IJ;'t IJ||
+Oedipus|NL|holland-kyst|||
+Folkingebrew|NL||||
+Dutch Bargain|NL||||
+Stadshaven|NL|holland-kyst|Stadshaven Brouwerij||
+Cantillon|BE|bruxelles|||
+3 Fonteinen|BE|pajottenland|Drie Fonteinen||
+Lindemans|BE|pajottenland|Lindemanns||
+Het Anker|BE|antwerpen|Gouden Caroulus|Gouden Carolus;Lucifer;Maneblusser;Gouden Caroulus;Indulgence|
+Chimay|BE|hainaut|Bières de Chimay;Abbaye de Scourmont||t
+Corsendonk|BE|antwerpen||Tempelier|
+Boon|BE|pajottenland|Frank Boon|Duivelsbier|
+Vanhonsebrouck|BE|vestflandern|Kasteel Brouwerij Vanhonsebrouck;Van Honsebrouck|Kasteel;Brigand;Passchendaele;Filou;St. Louis|
+Huyghe|BE|ostflandern|Delirium - Huyghe Brewery;Delirium Huyghe;Huyge|Delirium;Mongozo;La Guillotine;Averbode|
+Van Steenberge|BE|ostflandern||Gulden Draak;Piraat;Augustijn;Bornem;Monk's Café|
+St. Bernardus|BE|vestflandern|St.Bernardus;Sint Bernardus;St Bernardus;St. Bernadus;St Bernadus||
+De Struise|BE|vestflandern|De Struise Brouwers;Struise;Struise Black Damnation|Pannepot;Black Albert|
+De Ranke|BE|vestflandern||XX Bitter;Guldenberg;Kriek de Ranke;Pere Noel|
+Bosteels|BE|ostflandern||Tripel Karmeliet;Karmeliet;Kwak;Pauwel Kwak;Deus|
+Verhaeghe|BE|vestflandern|Verhaeghe Vichte|Duchesse de Bourgogne;Barbe|
+Achouffe|BE|ardennerne|Brasserie d'Achouffe;d'Achouffe|La Chouffe;Mc Chouffe;Mcchouffe;Cherry Chouffe;N'Ice Chouffe;Chouffe;Houblon Chouffe|
+Rodenbach|BE|vestflandern|||
+Hanssens|BE|pajottenland|Hanssens Artisanaal||
+De Halve Maan|BE|vestflandern|Halve Maan|Brugse Zot;Straffe Hendrik;Blanche de Bruges|
+Duvel Moortgat|BE|antwerpen|Moortgat|Duvel;Vedett;Maredsous|
+Dupont|BE|hainaut|De La Brasserie Dupont|Saison Dupont;Moinette;Avec les Bons Voeux;Avec les Bons Vœux|
+Du Bocq|BE|ardennerne||Gauloise;Blanche de Namur;Deugniet;Corsaire;Saison Regal;Triple Moine|
+De la Senne|BE|bruxelles||Taras Boulba;Zinnebir;Jambe de Bois|
+Leffe|BE||Abbaye de Leffe||
+De Brabandere|BE|vestflandern|Bavik|Petrus;Wittekerke;Bavik|
+Het Nest|BE|antwerpen||Schuppenboer;Kleveretien|
+John Martin|BE|||Gordon;Bourgogne des Flandres;Martin's|
+Timmermans|BE|pajottenland|Brewery John Martin & Brewery Timmermans||
+St-Feuillien|BE|hainaut|St. Feuillien;St Feuillien;Saint-Feuillien|Grisette|
+Tilquin|BE|pajottenland|Gueuzerie Tilquin||
+Westmalle|BE|antwerpen|Brouwerij der Trappisten van Westmalle;Trappisten van Westmalle;Westmalle - Trapist;Westmalle Trapist||t
+Westvleteren|BE|vestflandern|Sint-Sixtusabdij;Trappist Westvleteren;Brouwerij De Sint-Sixtusabdij van Westvleteren;Sint-sixtus;Vleteren|Saint-Sixtus Abbey|t
+Rochefort|BE|ardennerne|Abbaye Notre-Dame de Saint-Rémy;Abbaye Notre-Dame de Saint-Remy;Trappistes Rochefort;Abbaye de Rochefort;Abbey Notre-Dame de Saint-Rémy;Trappisten Rochefort||t
+Orval|BE|ardennerne|Brasserie d'Orval;d'Orval;Abbaye d'Orval||t
+Achel|BE|flamsk-brabant|Achelse Kluis;Brouwerij der Sint-Benedictusabdij De Achelse Kluis||
+Roman|BE|ostflandern||Ename;Adriaen Brouwer;Gentse Strop;Sloeber|
+Dubuisson|BE|hainaut||Bush;Cuvée des Trolls;Surfine;Peche Mel Bush|
+Brussels Beer Project|BE|bruxelles|||
+Val-Dieu|BE|ardennerne|Brasserie de l'Abbaye du Val-Dieu;Abbaye du Val-Dieu;Val Dieu||
+Abbaye des Rocs|BE|hainaut|Brasserie de l'Abbaye des Rocs;Abbaye des Rock;Des Rocs|Montagnarde|
+'t Verzet|BE|vestflandern|Verzet;Brouwerij 't Verzet||
+De Dolle Brouwers|BE|vestflandern|De Dolle|Oerbier;Stille Nacht;Arabier;Dulle Teve;Extra Export|
+Oud Beersel|BE|pajottenland|||
+Liefmans|BE|ostflandern||Goudenband|
+Malheur|BE|ostflandern|||
+De Hoorn|BE|flamsk-brabant||Cornet|
+Palm|BE|flamsk-brabant||Brugge Tripel;Brugge Triple|
+De Blaugies|BE|hainaut|Brasserie de Blaugies;Blaugies|Saison de l'Epeautre;La Moneuse|
+The Musketeers|BE|ostflandern|Musketeers;Brouwerij The Musketeers|Troubadour|
+Hoegaarden|BE|flamsk-brabant|||
+Haacht|BE|flamsk-brabant|Brouwerij Haacht Brasserie|Tongerlo;Primus|
+De Koninck|BE|antwerpen|||
+Alvinne|BE|vestflandern|||
+Brasserie des Légendes|BE|hainaut|des Légendes;Légendes|Hercule;Goliath;Quintine|
+Fantôme|BE|ardennerne|Brasserie Fantôme;Fantome||
+Boerenerf|BE|pajottenland|Het Boerenerf||
+Girardin|BE|pajottenland|||
+Ter Dolen|BE|flamsk-brabant|||
+Lambiek Fabriek|BE|pajottenland|||
+De Cam|BE|pajottenland|||
+Mort Subite|BE|pajottenland|||
+Van den Bossche|BE|ostflandern||Kerstpater;Pater Lieven;Buffalo|
+Omer Vander Ghinste|BE|vestflandern|Vander Ghinste|Omer;Cuvée des Jacobins;Brasserie LeFort|
+Caulier|BE|hainaut||Paix Dieu;Paix-Dieu;Bon Secours|
+Lefebvre|BE|||Barbar;Barbãr;Hopus;Floreffe;Blanche de Bruxelles|
+Strubbe|BE|vestflandern|||
+Silly|BE|hainaut||Scotch Silly;Double Enghien;Enghien|
+Siphon|BE|vestflandern|||
+Dok Brewing|BE|ostflandern|Dok||
+Vault City|GB|skotland|||
+Northern Monk|GB|nordengland|Northern Monk Collab||
+Brew York|GB|nordengland|||
+BrewDog|GB|skotland|Brew Dog||
+DEYA|GB|sydengland|||
+Verdant|GB|sydengland|||
+Polly's|GB||Pollys||
+Cloudwater|GB|nordengland|Cloudwater Brew||
+Left Handed Giant|GB|sydengland|||
+Pomona Island|GB|nordengland|Pomona Island Brew||
+North Brewing|GB|nordengland|North||
+Burnt Mill|GB||||
+Vocation|GB|nordengland|||
+Track|GB|nordengland|||
+Azvex|GB|nordengland|||
+Pastore|GB||||
+Vibrant Forest|GB|sydengland|||
+Donzoko|GB|nordengland|||
+Fierce|GB|skotland|||
+Samuel Smith|GB|nordengland|Samuel Smith's||
+Belhaven|GB|skotland|||
+Emperor's|GB|midtengland|Emperors||
+Tartarus|GB|nordengland|||
+Pentrich|GB|midtengland|||
+Seven Bro7hers|GB|nordengland|Seven Brothers||
+Thornbridge|GB|midtengland||Jaipur|
+Siren|GB|sydengland|Siren Craft Brew||
+Pressure Drop|GB|london|||
+The Kernel|GB|london|Kernel||
+Buxton|GB|midtengland|||
+Beak|GB|sydengland|||
+Holy Goat|GB|skotland|||
+Epochal|GB|skotland|||
+Sureshot|GB|nordengland|||
+Neon Raptor|GB|midtengland|||
+Tiny Rebel|GB||Tiny Rebel Wales||
+Wylam|GB|nordengland|||
+Overtone|GB|skotland|||
+Fuller's|GB|london|Fuller's Griffin;Fullers;Fuller's Griffins Brewery;Fullers Chiswick||
+Boundary|GB||||
+Anspach & Hobday|GB|london|||
+Rivington|GB|nordengland|||
+Greene King|GB|||Old Speckled Hen;Abbot Ale|
+Innis & Gunn|GB|skotland|||
+Burning Sky|GB|sydengland|||
+Adnams|GB||||
+Batemans|GB||||
+Brass Castle|GB|nordengland|||
+Duration|GB||||
+Tennent's|GB|skotland|Tennents||
+Harviestoun|GB|skotland||Ola Dubh;Old Engine Oil|
+Pretty Decent Beer Co.|GB|london|Pretty Decent||
+Two Flints|GB|sydengland|||
+Whiplash|IE|irland|||
+The White Hag|IE|irland|White Hag||
+O'Hara's|IE|irland|Ohara's;O'Haras;Oharas;Carlow||
+Galway Bay|IE|irland|||
+Wicklow Wolf|IE|irland|||
+Guinness|IE|irland|||
+Goose Island|US|midtvesten|Goose Island Beer;Goose Island Bourbon County|Bourbon County|
+Perennial|US|midtvesten|Perennial Artisan Ales||
+Side Project|US|midtvesten|||
+The Bruery|US|californien|Bruery||
+Founders|US|midtvesten|||
+Stone|US|californien|Stone Brewing Berlin||
+Mortalis|US|new-york|||
+Equilibrium|US|new-york|||
+450 North|US|midtvesten|||
+Revision|US||||
+Sierra Nevada|US|californien||Bigfoot|
+3 Sons|US|sydstaterne|||
+Drekker|US|midtvesten|||
+Fremont|US|pacific-northwest|||
+Resident Culture|US|sydstaterne|||
+AleSmith|US|californien||Speedway Stout|
+Transient|US|midtvesten|Transient Artisan Ales||
+Anchorage|US||||
+Adroit Theory|US|sydstaterne|||
+Outer Range|US|colorado|||
+Trillium|US|new-england|||
+The Veil|US|sydstaterne|Veil||
+Other Half|US|new-york|||
+Kona|US||||
+Hop Butcher|US|midtvesten|Hop Butcher For The World||
+Tripping Animals|US|sydstaterne|||
+Toppling Goliath|US|midtvesten|||
+Sante Adairius|US|californien|Sante Adairius Rustic Ales||
+Firestone Walker|US|californien|||
+Monkish|US|californien|||
+Epic|US||||
+Finback|US|new-york|Finback NY||
+Bottle Logic|US|californien|||
+Barreled Souls|US|new-england|||
+DankHouse|US|midtvesten|||
+Industrial Arts|US|new-york|||
+RaR|US|new-york|||
+Prairie|US||Prairie Artisan Ales;Krebs Brewing Co. Prairie Artisan Ales||
+Foam Brewers|US|new-england|Foam||
+Commonwealth|US|sydstaterne|||
+Pipeworks|US|midtvesten|||
+Pure Project|US|californien|||
+Jackie O's|US|midtvesten|||
+Hudson Valley|US|new-york|||
+Angry Chair|US|sydstaterne|||
+Phase Three|US|midtvesten|||
+Jester King|US|sydstaterne|||
+Hoppin' Frog|US|midtvesten|Hoppin Frog;Hoppin’ Frog||
+Modern Times|US|californien|||
+Horus Aged Ales|US|californien|Horus||
+Moksa|US|californien|||
+Old Nation|US|midtvesten|||
+de Garde|US|pacific-northwest|||
+Brooklyn|US|new-york|||
+Brujos|US|pacific-northwest|||
+Revolution|US|midtvesten|||
+North Coast|US|californien||Old Rasputin|
+Great Notion|US|pacific-northwest|||
+Parish|US|sydstaterne|||
+Lagunitas|US|californien|||
+Anchor|US|californien|||
+Dogfish Head|US|new-york|||
+Bell's|US|midtvesten|||
+Xül|US|sydstaterne|Xul||
+Superstition|US||Superstition Meadery||
+Messorem|CA|quebec|Messorem Bracitorium||
+Brasserie du Bas-Canada|CA|quebec|Bas-Canada;Bas Canada;du Bas-Canada||
+Dieu du Ciel!|CA|quebec|Dieu du Ciel|Péché Mortel|
+Bellwoods|CA|ontario|||
+Badlands|CA|ontario|||
+Third Moon|CA|ontario|||
+Sir John|CA|quebec|Brasserie Sir John||
+5e Baron|CA|quebec|||
+BreWskey|CA|quebec|||
+Unibroue|CA|quebec||La Fin du Monde;Maudite|
+The Piggy Brewing Company|FR||Piggy;The Piggy||
+Hoppy Road|FR||||
+Popihn|FR||||
+Garage Beer|ES|catalonien|Garage;Garage Beer Barcelona;Garage Beer Co||
+SOMA|ES|catalonien|Soma Beer||
+Basqueland|ES|nordspanien|||
+Naparbier|ES|nordspanien|||
+Espiga|ES|catalonien|||
+Laugar|ES|nordspanien|||
+Estrella Damm|ES|catalonien|Estrella||
+Dois Corvos|PT||||
+Baladin|IT|norditalien|Birrificio Agricolo Baladin||
+CRAK|IT|norditalien|||
+Birrificio Italiano|IT|norditalien||Tipopils|
+Amarcord|IT||Birra Amarcord;Amacord||
+Peroni|IT||||
+Eggenberg|AT|salzburg|Schloss Eggenberg|Samichlaus;Sammichlaus;Samiclaus;Samclaus|
+Stift Engelszell|AT|salzburg|Engelszell;Trappistenbier-Brauerei||
+Stiegl|AT|salzburg|||
+Bevog|AT||||
+BFM|CH||Brasserie des Franches-Montagnes||
+Seven Island|GR||||
+Underwood|UA||||
+Ten Men|UA||||
+Pravda|UA||||
+One Drop|AU||||
+Wildflower|AU||Wildflower Brewing & Blending||
+Garage Project|NZ||||
+8 Wired|NZ||||
+Hitachino Nest|JP|japan-kanto|Kiuchi;Hitachino||
+Uchu|JP||||
+Föroya Bjór|FO||Föroya Bjor;Foroya Bjor||
+Okkara|FO||||
+Sapporo|JP||||
+Asahi|JP||||
+# fra butikkernes varer, december 2026
+Hopalaa|LV||||
+Anderson's|EE||Andersons||
+Attik|ES||Attik Brewing||
+Nurme|LV||||
+TankBusters|PL||Tankbusters;Tank Busters;Browar Tankbusters||
+Genys|LT||||
+Bicycle Brewing|DK||||
+SanFrutos|ES||San Frutos||
+Baxbier|NL||Bax Bier||
+Pulfer|HR||||
+Spike Brewery|SE||||
+Tuju|FI||||
+Magic Road|PL||Browar Magic Road||
+OSO Brew|ES||||
+Bereta|RO||||
+BRYGhanen|DK||||
+Salt Beer Factory|GB||||
+Grimbergen|BE||||
+La Malpolon|FR||||
+Didko|UA||||
+Hertog Jan|NL||||
+DuckPond|SE||Duck Pond||
+Canediguerra|IT||||
+George Gale|GB||George Gale & Co||
+Rockmill|PL||Browar Rockmill||
+Grugg & Makk|IS||Grugg og Makk||
+BlackStack|US||||
+Fat Orange Cat|US||||
+Nepomucen|PL||Nepo;Nepo Polen;Browar Nepomucen||
+Celestial Beerworks|US||||
+Westbrook|US||||
+Two Chefs|NL||||
+Timber Ales|US||||
+Ten Hands|SE||||
+Lough Gill|IE||||
+Wild Raccoon|IT||||
+Gross|ES||||
+Les Intenables|FR||||
+La Superbe|FR||||
+Millpond|US||||
+Frequentem|US||||
+Everywhere|US||||
+Spyglass|US||||
+Autodidact|US||Autodidact Beer||
+HORAL|BE||||
+Belleflower|US||||
+Prizm|FR||||
+Dilewyns|BE|||Vicaris|
+Wax Wings|US||||
+Antwerpse Brouw Compagnie|BE|||Seefbier;Bootjes Bier|
+The Brew Society|BE||||
+Grimm|US||Grimm Artisanal Ales||
+Kragelund|DK||||
+Ø-Bryg|DK||||
+Mount Saint Bernard|GB||Mount Saint Bernard Abbey;Mount St Bernard Abbey|Tynt Meadow|t
+Against the Grain|US||||
+Tin Barn|US||||
+Menno Olivier|NL||||
+Lupulus|BE||||
+Icarus|US||||
+Kerkom|BE||||
+Full Circle Brew|GB||||
+Eylenbosch|BE||||
+Vliegende Paard Brouwers|BE|||Préaris|
+Hedonis|BE||||
+Force Majeure|BE||||
+Hubbard's Cave|US||||
+Seoul Brewery|KR||||
+Fonta Flora|US||||
+Dancing Gnome|US||||
+Mills Brewing|GB||||
+Brix City|US||||
+Shepherd Neame|GB||Shepheard Neame|Bishops Finger;Bishop's Finger|
+De Bie|BE||||
+Den Herberg|BE||||
+Forager|US||||
+La Binchoise|BE|hainaut|Binchoise|Binchoise|
+Hijos de Rivera|ES|||1906|
+Tuletorn|EE||||
+Hill Farmstead|US||||
+Norbæk Gårdbryggeri|DK||||
+Blaugies|BE||||
+Ossett|GB||||
+Piwne Podziemie|PL||||
+CLAG|US||Clag Brewing Ohio||
+Abbeydale|GB||||
+Hoof Hearted|US||||
+Ever Grain|US||||
+Slaapmutske|BE||||
+Broeder Jacob|BE||||
+Abomination|US||||
+Affligem|BE||||
+Brulo|GB||Brulø||
+Vemb Bryghus|DK||||
+Thurø Bryghus|DK||||
+Hvide Sande Bryghus|DK||||
+Skanderborg Bryghus|DK||||
+H.C. Andersen Brewery|DK||||
+Skovlyst|DK||||
+Viborg Bryghus|DK||||
+Kladno|CZ||Pivovar Kladno||
+Früli|BE||||
+Crabbie's|GB||||
+Anders|BE||Brouwerij Anders||
+Brasserie Minne|BE||||
+Deca|BE||Deca Brouwerij||
+De Werf|BE||Brouwerij De Werf||
+Rogue|US||Rogue Ales;Rouge Ales||
+Atelier Vrai|FR||||
+Nerdbrewing|SE||||
+2085 Brewery|DK||2085||
+Rochehaut|BE||||
+Ciney|BE||||
+Castelain|FR||Brasserie Castelain|Jade;Ch'ti|
+3 Monts|FR||Brasserie 3 Monts||
+Lost|BE||Brouwerij LOST||
+Bryghuset no. 5|DK||||
+Corne du Bois des Pendus|BE|ardennerne|La Corne|La Corne|
+La Choulette|FR|nordfrankrig|Brasserie La Choulette||
+Sullivan's|IE|irland|Sullivans;Sullivans Brewing Company||
+Alhambra|ES|||Alhambra Reserva|
+Brasserie de Cazeau|BE|hainaut|De Cazeau|Tournay|
+Minne|BE|ardennerne|Brasserie Minne|Ardenne Stout;Ardenne Givree;Ardenne Triple|
+Loterbol|BE|flamsk-brabant|Brouwerij Loterbol|Tuverbol|

@@ -1,0 +1,20 @@
+# Samme øl under flere navne. bryggeri | nøgle (som nkey() laver den, uden bryggerinavnet) | bruges i stedet
+Chimay | grande reserve | blue
+Chimay | blue grande reserve | blue
+Chimay | premiere | red
+Chimay | premiere red | red
+Chimay | cinq cents | tripel
+Chimay | cinq cents tripel | tripel
+Chimay | blue doree | gold
+Chimay | doree | gold
+Westmalle | extra | extra
+De Halve Maan | brugse zot | blond brugse zot
+Duvel Moortgat | duvel moortgat | duvel
+Duvel Moortgat | duvel original | duvel
+Achouffe | chouffe | blond chouffe
+Achouffe | blond chouffe | blond chouffe
+Vanhonsebrouck | red kasteel | kasteel red
+Bosteels | karmeliet | karmeliet tripel
+Schneider Weisse | aventinus tap6 | aventinus
+Huyghe | delirium | delirium tremens
+Verhaeghe | bourgogne duchesse | bourgogne duchesse

@@ -1,0 +1,62 @@
+{
+  "name": "Ølish – øl fra danske netbutikker",
+  "short_name": "Ølish",
+  "description": "Priser på specialøl fra danske netbutikker, medaljer, stile, humle og din egen ølkælder.",
+  "lang": "da",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf6ec",
+  "theme_color": "#b86e14",
+  "icons": [
+    {
+      "src": "img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Dagens blindgæt",
+      "url": "./#/dagens",
+      "icons": [
+        {
+          "src": "img/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Tilbud",
+      "url": "./#/tilbud",
+      "icons": [
+        {
+          "src": "img/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Min ønskeliste",
+      "url": "./#/kaelder?tab=oenskeliste",
+      "icons": [
+        {
+          "src": "img/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ],
+  "categories": [
+    "food",
+    "shopping",
+    "lifestyle"
+  ]
+}

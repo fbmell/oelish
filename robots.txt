@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /raw/
+
+Sitemap: https://fbmell.github.io/oelish/sitemap.xml
