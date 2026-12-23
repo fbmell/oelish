@@ -2,7 +2,7 @@
 
 > Projektets hukommelse. En ny session læser den først og opdaterer **Fremdrift** og **Næste skridt**, før den slutter.
 
-**Siden:** https://fbmell.github.io/oelish/ (GitHub Pages fra `main`, når Fredrik har slået det til)
+**Siden:** https://fbmell.github.io/oelish/ (GitHub Pages fra `main`, live siden 23/12 2026)
 **Søsterside:** [Vinish](https://vinish.dk) (mappen `../vinish`). Ølish er bygget over samme skabelon; koden er delt i to og udvikles hver for sig.
 
 ## Mål
@@ -17,7 +17,6 @@ Det samme som Vinish, bare med luksusøl: find god øl, forstå den, og se, hvor
 6. Synkode og "Smag sammen" er slået fra, til Fredrik har oprettet et Supabase-projekt.
 
 ## Næste skridt
-- [ ] Fredrik: slå GitHub Pages til (Settings → Pages → Deploy from a branch → `main`, mappen `/ (root)`).
 - [ ] Prisopdatering hver uge (`UGENTLIG.md`). Efter tre uger, fra 13/1 2027, virker "Virkelig gode tilbud" rigtigt.
 - [ ] Eget domæne (Fredrik). Ret adressen i `scrape/pages.mjs` (`SITE`), `index.html`, `robots.txt`, `404.html`, `js/views/daily.js` og `js/lib/friend.js`, og læg en `CNAME`-fil i roden.
 - [ ] Beer-me (ca. 236 øl) skriver hverken størrelse eller styrke på listen; produktsiderne kan læses.
@@ -38,4 +37,4 @@ Koden er overtaget fra Vinish og tilpasset øl, men **ikke testet på Ølish**, 
 - Søgningen "to øl" består af fyldord; bryggerinavne af den slags findes, før fyldordene fjernes.
 
 ## Fremdrift (log – nyeste øverst)
-- **23/12 2026** Første udgave: 64 butikker, 5.082 øl på lager, 548 bryggerier, 1.040 øl i flere butikker, 104 med medalje. Alle sider, tests, dokumentation og 486 sider til Google.
+- **23/12 2026** Første udgave: 64 butikker, 5.082 øl på lager, 548 bryggerier, 1.040 øl i flere butikker, 104 med medalje. Alle sider, tests, dokumentation og 486 sider til Google. Siden er live og tjekket på nettet.
