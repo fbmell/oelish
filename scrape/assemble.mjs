@@ -6,6 +6,7 @@ import { goodPrice } from '../js/lib/goodprice.js';
 import { pickFinds, dealRank } from '../js/lib/picks.js';
 import { windowFor } from '../js/lib/aging.js';
 import { imgUrls } from '../js/lib/img.js';
+import { writePages } from './pages.mjs';
 import { fold, bkey, nkey, known, BRYG, STIL, STILE, LANDE, OMR } from './navne.mjs';
 const J = (p, d) => { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch (e) { if (d !== undefined) return d; throw e; } };
 const W = (p, o) => fs.writeFileSync(p, JSON.stringify(o) + '\n');
@@ -60,6 +61,7 @@ for (const L of grp.values()) { const Y = new Set(L.map(r => r.y).filter(Boolean
 // ---- øl ----
 const B = new Map();
 for (const r of R) { const fid = hid((r.bk || '?') + '|' + r.k + (r.bk ? '' : '|' + (r.ab ?? ''))), id = hid(fid + '|' + (r.y || '') + '|' + (r.z || '')); if (!B.has(id)) B.set(id, { id, fid, L: [] }); B.get(id).L.push(r); }
+const FAMR = new Map(); for (const b of B.values()) FAMR.set(b.fid, (FAMR.get(b.fid) || []).concat(b.L));
 const PREV = {}; const dir = d => fs.existsSync(d) ? fs.readdirSync(d) : [];
 for (const f of dir('data/w')) Object.assign(PREV, J('data/w/' + f)); const HIST = {}; for (const f of dir('data/h')) Object.assign(HIST, J('data/h/' + f));
 const AWARD = J('scrape/medaljer.json', { m: [] }).m; const aKey = new Map(); for (const a of AWARD) { const b = known(a.b), bk = b ? bkey(b.n) : bkey(a.b); let k = nkey(a.n); const bw = new Set(fold(a.b).split(' ').concat(b ? fold(b.n).split(' ') : [])), w = k.split(' ').filter(x => !bw.has(x)); if (w.length && w.join('')) k = w.join(' '); k = SAME.get((b ? b.n : a.b) + '|' + k) || k; const q = bk + '|' + k; if (!aKey.has(q)) aKey.set(q, []); aKey.get(q).push(a); }
@@ -68,8 +70,10 @@ for (const b of B.values()) {
   const L = b.L, inS = L.filter(r => r.s); if (!inS.length && !PREV[b.id]) { drop.udsolgt++; continue; }
   const F = inS.length ? inS : L, w = { id: b.id, fid: b.fid };
   w.pr = F[0].pr; w.n = top(F.map(r => r.n).sort((x, y) => (x.length > 60) - (y.length > 60) || y.length - x.length))[0]; w.y = F[0].y || null; w.z = F[0].z || null;
-  { const a = L.map(r => r.ab).filter(x => x != null); w.ab = a.length ? top(a.map(x => Math.round(x * 10) / 10))[0] : null; }
-  const V = {}; for (const r of L) (r.st || []).forEach((g, i) => { V[g] = (V[g] || 0) + (i ? .4 : 1) * (['lager', 'ipa', 'stout', 'golden-ale', 'frugt-sour', 'juleoel', 'old-ale', 'porter'].includes(g) ? .8 : 1); });
+  // stil og manglende styrke deles af alle størrelser og årgange af samme øl
+  const FL = FAMR.get(w.fid) || L;
+  { const a = L.map(r => r.ab).filter(x => x != null), b = FL.map(r => r.ab).filter(x => x != null); w.ab = a.length ? top(a.map(x => Math.round(x * 10) / 10))[0] : b.length && Math.max(...b) - Math.min(...b) <= .5 ? top(b.map(x => Math.round(x * 10) / 10))[0] : null; }
+  const V = {}; for (const r of FL) (r.st || []).forEach((g, i) => { V[g] = (V[g] || 0) + (i ? .4 : 1) * (['lager', 'ipa', 'stout', 'golden-ale', 'frugt-sour', 'juleoel', 'old-ale', 'porter'].includes(g) ? .8 : 1); });
   w.g = Object.entries(V).sort((x, y) => y[1] - x[1]).map(x => x[0]).slice(0, 2); if (w.g[1] && V[w.g[1]] < V[w.g[0]] * .5) w.g = w.g.slice(0, 1);
   const kb = known(w.pr); w.co = coOf(L[0].bk, w.pr) || (top(L.map(r => r.co).filter(Boolean)) || [''])[0]; w.r = kb && kb.r || '';
   if (w.co === 'BE' && w.g[0] === 'old-ale') w.g[0] = 'belgisk-staerk-moerk'; if (w.ab != null && w.ab <= .5 && !w.g.includes('alkoholfri')) w.g.unshift('alkoholfri');
@@ -165,3 +169,5 @@ console.log(`${beers.length} øl (${IN.length} på lager, ${OUT.length} udsolgte
 console.log(`i flere butikker: ${IN.filter(w => w.ps > 1).length} · tilbud ${deals.length}, førpris ${sales.length}, fund ${finds.length} · medaljer ${medals} · skrivevarianter samlet ${joined} · fravalgt`, drop);
 const no = k => IN.filter(w => k(w)).length; console.log(`uden bryggeri ${no(w => !w.pr)} · land ${no(w => !w.co)} · stil ${no(w => !w.g.length)} · styrke ${no(w => w.ab == null)} · størrelse ${no(w => !w.z)} (anslået ${no(w => w.o.includes('zca'))}) · billede ${no(w => !w.im)}`);
 console.log('typer', Object.fromEntries([...'ilsubwmka'].map(c => [c, no(w => w.c === c)])), 'regression', Object.fromEntries(Object.entries(REG).map(([k, v]) => [k, v.b])));
+// siderne til Google: stil/ humle/ land/ oel/ + sitemap.xml
+{ const kb = (f, k) => J(`data/kb/${f}.json`)[k]; console.log('sider til Google:', writePages({ root: '.', date: TODAY, beers: IN, kb: { stile: kb('stile', 'stile'), humle: kb('humle', 'humle'), countries: kb('countries', 'countries'), foods: kb('foods', 'foods') }, shops: SHOPS })); }

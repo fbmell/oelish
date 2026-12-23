@@ -4,10 +4,10 @@
   "description": "Ølish – kun værktøjer til lokal kørsel (siden selv har intet byggetrin)",
   "type": "module",
   "scripts": {
-    "scrape": "node tools/scrape_local.mjs",
-    "assemble": "node scrape/assemble.mjs",
-    "suspects": "node tools/score_suspects.mjs",
-    "check": "bash tools/check_js.sh"
+    "hent": "node tools/hent.mjs && node tools/hent_egen.mjs",
+    "saml": "node scrape/tolk.mjs && node scrape/assemble.mjs",
+    "tjek": "bash tools/check_js.sh",
+    "test": "node tools/scan_pages.mjs && node tools/test_data.mjs && node tools/test_priser.mjs && node tools/test_smag.mjs && node tools/test_sider.mjs"
   },
   "devDependencies": {
     "playwright": "^1.49.0"

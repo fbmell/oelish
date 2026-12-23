@@ -1,5 +1,5 @@
 // "Smag sammen": et fælles rum med en kort kode. Rummet ligger som én post hos Supabase gennem de samme tre funktioner som synkoden
-// (vin_pull/vin_push/vin_forget i tools/sync.sql) – ingen ny SQL. Hver telefon retter kun sin egen del og prøver igen, hvis en anden
+// (oel_pull/oel_push/oel_forget i tools/sync.sql) – ingen ny SQL. Hver telefon retter kun sin egen del og prøver igen, hvis en anden
 // nåede først (rev). Rummet er kortlivet: værten lukker det, ellers sletter et timejob
 // hos Supabase det efter 24 timer (tools/room_cleanup.sql) – eller en af telefonerne, hvis Ølish åbnes først (sweep).
 // Koden er kort (6 tegn), så der må aldrig ligge andet i rummet end fornavne, øllen og smagningen.
@@ -32,7 +32,7 @@ export function dropMine(c) { const o = load(); delete o[c]; keep(o); }
 // ---------- lageret ----------
 export class Closed extends Error { }
 export async function pull(c) {
-  const r = await rpc('vin_pull', { p_code: key(c) });
+  const r = await rpc('oel_pull', { p_code: key(c) });
   if (!r.data || r.data.kind !== 'rum' || Date.now() - r.data.at > DAY) throw new Closed();
   return { rev: r.rev, data: r.data };
 }
@@ -41,7 +41,7 @@ export async function mutate(c, fn) {
   let r = await pull(c);
   for (let i = 0; i < 10; i++) {
     const d = JSON.parse(JSON.stringify(r.data)); if (fn(d) === false) return r;
-    const w = await rpc('vin_push', { p_code: key(c), p_data: d, p_rev: r.rev });
+    const w = await rpc('oel_push', { p_code: key(c), p_data: d, p_rev: r.rev });
     if (w.ok) return { rev: w.rev, data: d };
     if (!w.data) throw new Closed();
     r = { rev: w.rev, data: w.data }; await new Promise(ok => setTimeout(ok, 40 + Math.random() * 260 * (i + 1)));
@@ -51,7 +51,7 @@ export async function mutate(c, fn) {
 export async function create(name, round) {
   for (let i = 0; i < 5; i++) {
     const c = rnd(6, ABC), pid = newPid();
-    const w = await rpc('vin_push', { p_code: key(c), p_rev: 0, p_data: { kind: 'rum', at: Date.now(), r: 1, show: 0, ...round, P: { [pid]: { n: cleanName(name) } }, H: [] } });
+    const w = await rpc('oel_push', { p_code: key(c), p_rev: 0, p_data: { kind: 'rum', at: Date.now(), r: 1, show: 0, ...round, P: { [pid]: { n: cleanName(name) } }, H: [] } });
     if (w.ok) { setMine(c, { pid, name: cleanName(name), host: true }); return c; }
   }
   throw new Error('Rummet kunne ikke oprettes – prøv igen');
@@ -70,7 +70,7 @@ export const next = (c, r, round) => mutate(c, d => {
   const s = {}; for (const [p, x] of Object.entries(d.P || {})) if (x.a && x.a.r === r) s[p] = x.a.face;
   d.H = (d.H || []).concat({ w: d.w, s }).slice(-20); d.r = r + 1; Object.assign(d, round);
 });
-export async function close(c) { await rpc('vin_forget', { p_code: key(c) }); dropMine(c); }
+export async function close(c) { await rpc('oel_forget', { p_code: key(c) }); dropMine(c); }
 // ryd op efter rum, ingen lukkede: slettes hos Supabase, næste gang en af deltagerne åbner Ølish
 export async function sweep() {
   if (!enabled) return;

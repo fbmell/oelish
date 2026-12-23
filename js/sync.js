@@ -1,6 +1,6 @@
 // Synkode: samme kælder, vurderinger, noter, ønskeliste og likes på flere enheder – uden login.
 // En lang tilfældig kode (ca. 119 bit) er både navn og nøgle. Data ligger hos Supabase (tools/sync.sql) under SHA-256 af koden.
-// Gang: hent (vin_pull) → flet med de lokale data (store.mergeData, nyeste ændring pr. post vinder) → gem lokalt → send (vin_push med
+// Gang: hent (oel_pull) → flet med de lokale data (store.mergeData, nyeste ændring pr. post vinder) → gem lokalt → send (oel_push med
 // rev); har en anden enhed sendt imens, kommer dens udgave retur, og der flettes igen. Synkroniserer ved start, når siden kommer i
 // forgrunden, når nettet kommer igen, og 2 s efter hver ændring.
 import { SYNC_URL, SYNC_KEY } from './sync-config.js';
@@ -39,13 +39,13 @@ export async function syncNow() {
   if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
   busy = true; emit();
   try {
-    const code = st.code; let r = await rpc('vin_pull', { p_code: code });
+    const code = st.code; let r = await rpc('oel_pull', { p_code: code });
     for (let i = 0; i < 5; i++) {
       const local = store.get();
       const M = r.data ? store.mergeData(local, r.data) : JSON.parse(JSON.stringify(local));
       if (canon(M) !== canon(local)) { applying = true; try { store.replaceAll(M); } finally { applying = false; } }
       if (r.data && canon(M) === canon(r.data)) break; // intet nyt at sende
-      const w = await rpc('vin_push', { p_code: code, p_data: M, p_rev: r.rev });
+      const w = await rpc('oel_push', { p_code: code, p_data: M, p_rev: r.rev });
       if (w.ok) break;
       r = { rev: w.rev, data: w.data }; // en anden enhed nåede først – flet igen
     }
@@ -58,7 +58,7 @@ function later(ms = 2000) { clearTimeout(timer); timer = setTimeout(syncNow, ms)
 // Slå til med en ny kode (denne enheds data bliver udgangspunktet) eller forbind med en eksisterende kode (data flettes).
 export async function turnOn(code) { if (!enabled) return; st = { code: clean(code || newCode()) }; keep(); await syncNow(); return st.code; }
 export function turnOff() { st = {}; keep(); emit(); }
-export async function forget() { const c = st.code; turnOff(); if (c) await rpc('vin_forget', { p_code: c }); }
+export async function forget() { const c = st.code; turnOff(); if (c) await rpc('oel_forget', { p_code: c }); }
 
 let started = false;
 export function start() {

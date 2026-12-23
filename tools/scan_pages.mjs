@@ -19,7 +19,7 @@ const N = 4, work = async k => { // fire faner deler siderne
     const t = await p.evaluate(() => (document.querySelector('main')?.innerText || document.body.innerText) + '\n' + (document.querySelector('body > .sip')?.innerText || ''));
     const m = t.match(/.{0,40}\b(null|undefined|NaN|Infinity|\[object Object\])\b.{0,40}/); if (m) bad.push(rt + ' :: ' + m[0].replace(/\n/g, ' '));
     if (/Noget gik galt|Siden findes ikke/.test(t)) bad.push(rt + ' :: ' + t.slice(0, 120).replace(/\n/g, ' '));
-    const w = t.replace(/Østerbro Vin|Li' Vin|Jysk Vin|\w+ Vin\b|hvide druer|vinfade|med druer|end pilsner|nærmere vin|Uhrskov Vine|Vin og øl|og druer/g, '').match(/.{0,30}\b(vin|vine|vinen|vinene|rødvin|druer|kritiker\w*|Vinish|appellation)\b.{0,30}/i); if (w && !/^\/(oel|laer|om|bryggeri)/.test(rt)) bad.push(rt + ' :: vinord: ' + w[0].replace(/\n/g, ' '));
+    const w = t.replace(/Østerbro Vin|Li' Vin|Jysk Vin|\w+ Vin\b|hvide druer|vinfade|med druer|end pilsner|nærmere vin|Uhrskov Vine|Vin og øl|Vin, spiritus og øl|og druer/g, '').match(/.{0,30}\b(vin|vine|vinen|vinene|rødvin|druer|kritiker\w*|Vinish|appellation)\b.{0,30}/i); if (w && !/^\/(oel|laer|om|bryggeri)/.test(rt)) bad.push(rt + ' :: vinord: ' + w[0].replace(/\n/g, ' '));
     if (await p.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 2)) bad.push(rt + ' :: vandret overløb');
   } };
 await Promise.all([0, 1, 2, 3].map(work));
